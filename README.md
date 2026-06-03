@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Tanjina Faria 👋
 
-<!--
-**tanjina1261/tanjina1261** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+There's something satisfying about starting with a blank file and ending 
+with something that actually works. That feeling is why I keep building.
 
-Here are some ideas to get you started:
+CS graduate from BRAC University. My projects span web apps, backend APIs, 
+desktop tools, and graphics programming — each one a different problem, 
+a different language, something new learned along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently going deeper into backend development and machine learning. 
+The more I explore AI, the more curious I get — and I think that's 
+exactly how it should be.
+
+**Python · PHP · C · C++ · C# · SQL · REST APIs · Keras · OpenGL · Git**
+
+---
